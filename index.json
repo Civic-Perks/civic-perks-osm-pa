@@ -1,0 +1,64 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "PA",
+  "name": "Panama"
+ },
+ "at": "2026-12-07T01:23:38Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 45548,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12690,
+   "bytes": 899765,
+   "south": 7.1817,
+   "north": 8.5157
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12468,
+   "bytes": 899776,
+   "south": 8.5157,
+   "north": 8.9777
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12732,
+   "bytes": 899746,
+   "south": 8.9776,
+   "north": 9.0622
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 7658,
+   "bytes": 537352,
+   "south": 9.0621,
+   "north": 9.6459
+  }
+ ],
+ "bytes": 3236639,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 4936,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 4936,
+    "bytes": 349512,
+    "south": 7.2089,
+    "north": 11.0
+   }
+  ],
+  "bytes": 349512,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-pa",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 5026
+}
