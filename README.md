@@ -79,7 +79,51 @@ The cities and towns this repository names — **13 cities**, **93 towns** and 4
 | La Pintada | town | 8.5960 | -80.4465 |
 | La Villa de Los Santos | town | 7.9378 | -80.4150 |
 | Las Lajas | town | 8.2415 | -81.8692 |
-
-The other 46 towns are in the same files, in name order within their part.
+| Las Minas | town | 7.8001 | -80.7452 |
+| Los Pozos | town | 7.7886 | -80.6454 |
+| Macaracas | town | 7.7318 | -80.5520 |
+| Mandi Yala | town | 9.4327 | -79.1436 |
+| Mariato | town | 7.6479 | -80.9909 |
+| Montijo | town | 7.9932 | -81.0546 |
+| Mormagedub (Isla Maquina) | town | 9.4537 | -78.8532 |
+| Nalunega | town | 9.5503 | -78.9552 |
+| Natá | town | 8.3369 | -80.5177 |
+| Natá | town | 8.3386 | -80.5204 |
+| Nuevo Arraiján | town | 8.9261 | -79.7211 |
+| Nuevo Sasardí-Mulatupu | town | 8.9473 | -77.7502 |
+| Nusadub | town | 9.4471 | -78.8305 |
+| Ocú | town | 7.9463 | -80.7763 |
+| Olá | town | 8.4205 | -80.6507 |
+| Pacora | town | 9.0830 | -79.2904 |
+| Parita | town | 7.9971 | -80.5201 |
+| Pedasí | town | 7.5299 | -80.0260 |
+| Pesé | town | 7.9078 | -80.6149 |
+| Pocrí | town | 7.6606 | -80.1187 |
+| Portobelo | town | 9.5538 | -79.6549 |
+| Puerto Armuelles | town | 8.2726 | -82.8605 |
+| Quebrada Cayuco | town | 8.8202 | -82.0124 |
+| Querque | town | 8.0223 | -81.3898 |
+| Remedios | town | 8.2231 | -81.8287 |
+| Río de Jesús | town | 7.9841 | -81.1609 |
+| Río Sereno | town | 8.8188 | -82.8592 |
+| Sabanitas | town | 9.3469 | -79.8034 |
+| San Carlos | town | 8.4727 | -79.9562 |
+| San Francisco | town | 8.2468 | -80.9721 |
+| San Miguel | town | 8.4569 | -78.9370 |
+| Santa Fe | town | 8.5124 | -81.0789 |
+| Santa Fe | town | 8.6570 | -78.1560 |
+| Santa María | town | 8.1142 | -80.6647 |
+| Sieyic | town | 9.3867 | -82.6526 |
+| Soná | town | 8.0090 | -81.3150 |
+| Taboga | town | 8.7942 | -79.5548 |
+| Tolé | town | 8.2434 | -81.6719 |
+| Tonosí | town | 7.4087 | -80.4377 |
+| Trinchera | town | 7.7992 | -81.2771 |
+| Unión Chocó | town | 8.1017 | -77.6052 |
+| Vacamonte | town | 8.9133 | -79.6970 |
+| Veracruz | town | 8.8914 | -79.6256 |
+| Villa Unida | town | 9.1814 | -79.6159 |
+| Volcán | town | 8.7806 | -82.6443 |
+| Yaviza | town | 8.1567 | -77.6920 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
