@@ -4,8 +4,9 @@ The named places and the cities of **Panama** (PA), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 45,548 places in 4 part(s) of this repository
-- 4,936 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 45,696 places in 4 part(s) of this repository
+- 4,942 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 2,560 transport stops and 93 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **13 cities**, **93 towns** and 4,830 smaller settlements, 4,936 rows in all:
+The cities and towns this repository names — **13 cities**, **93 towns** and 4,836 smaller settlements, 4,942 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
